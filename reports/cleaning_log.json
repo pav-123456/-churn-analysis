@@ -1,0 +1,10 @@
+{
+  "rows_raw": 7078,
+  "duplicates_removed": 35,
+  "text_values_standardised": 98,
+  "monthly_charges_imputed": 21,
+  "total_charges_blank_fixed": 11,
+  "invalid_rows_removed": 0,
+  "rows_clean": 7043,
+  "churn_rate_pct": 26.9
+}

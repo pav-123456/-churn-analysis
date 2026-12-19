@@ -1,0 +1,22 @@
+feature,test,effect_size,p_value,significant_5pct
+tenure,Mann-Whitney U,0.498,4.317046945279648e-226,True
+Contract,chi-square,0.419,4.54763675185972e-269,True
+tenure_group,chi-square,0.37,2.7740693451924733e-208,True
+MonthlyCharges,Mann-Whitney U,0.308,8.382849929381537e-88,True
+InternetService,chi-square,0.258,7.739281726759124e-103,True
+TechSupport,chi-square,0.202,6.375127942127271e-63,True
+OnlineSecurity,chi-square,0.201,2.204460644239836e-62,True
+StreamingMovies,chi-square,0.193,1.2210855808193936e-57,True
+OnlineBackup,chi-square,0.193,1.1545875078882614e-57,True
+StreamingTV,chi-square,0.192,5.2459827902645e-57,True
+DeviceProtection,chi-square,0.192,2.5766759502824885e-57,True
+num_services,Mann-Whitney U,0.167,1.1531354834221559e-27,True
+PaymentMethod,chi-square,0.083,1.2552689635508162e-10,True
+autopay,chi-square,0.055,4.567278793812283e-06,True
+SeniorCitizen,chi-square,0.046,0.00011749157900403666,True
+PaperlessBilling,chi-square,0.039,0.0012087229438309194,True
+Partner,chi-square,0.039,0.0009533301951005096,True
+Dependents,chi-square,0.038,0.0015018371484248338,True
+gender,chi-square,0.002,0.8830594787516981,False
+PhoneService,chi-square,0.0,0.9795510758712577,False
+MultipleLines,chi-square,0.0,0.9996180889559464,False
